@@ -1,28 +1,28 @@
 class Wordx < Formula
   desc "Pure-Rust, zero-dependency, surgical OOXML (.docx) engine for AI agents"
   homepage "https://wordx.readthedocs.io/"
-  version "0.1.0"
+  version "0.1.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/QianyeSu/WordX/releases/download/v#{version}/wordx-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "2e0668ce00779e2283199a503c50bf6b2091108aaac56eac81275887112b3d3c"
+      sha256 "69f1b2fc9bbf1dab05d7f1b8cba3a005718424a55403b2a7659b80fe5542516a"
     end
     on_intel do
       url "https://github.com/QianyeSu/WordX/releases/download/v#{version}/wordx-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "0d7be9d9ac104cde5eeabc8e24714c7f5fe32d6b572cfd71b48aee0543f813cf"
+      sha256 "c705b26c60acb2da8021e0cf9b6c95a5bf0fa6acc61ef45ac74a88e70d0523a6"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/QianyeSu/WordX/releases/download/v#{version}/wordx-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "dcaf2fd9f7fb088c48f94058da64f5ecf29960cd66b3fa652b797a5379c766b7"
+      sha256 "15df85efdd8c29976cab983736e905342d1b9850cd3d80eec7148da25249c9ab"
     end
     on_intel do
       url "https://github.com/QianyeSu/WordX/releases/download/v#{version}/wordx-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6e643718b86281df4000403ed9cfb42d9d591e4039031a30f8d211d09bf6a233"
+      sha256 "9202e135a39863b0cc473fac14f0ed50a782a1b7a00aeb94340e58b0cffd015b"
     end
   end
 
